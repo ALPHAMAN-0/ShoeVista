@@ -9,7 +9,7 @@ Purpose: the technical, organisational and convention limits the design works wi
 | MERN stack: MongoDB, Express, React, Node.js | `README.md` |
 | Express 4 on Node.js, React 18, React Router 7, Vite 8, Tailwind CSS 3 | Versions from `Testing/server/package.json` and `Testing/client/package.json` |
 | Node.js server and client are ES module packages (`import`/`export`) | `"type": "module"` in `Testing/server/package.json` and `Testing/client/package.json` |
-| Data store is MongoDB, accessed through Mongoose 8 | `Testing/server/package.json`, `Testing/server/index.js` |
+| Data store is MongoDB, accessed through Mongoose 9 | `Testing/server/package.json`, `Testing/server/index.js` |
 | Database address comes from the environment variable `MONGO_URI` | `Testing/server/index.js` |
 | Client talks to the API through the base URL in `VITE_BASE_URL` | `Testing/client/src/pages/Men.jsx` and other pages and components that call the API |
 | Cart and wishlist live in browser `localStorage` | `Testing/client/src/context/CartContext.jsx`, [ADR-0003](../04-adr/0003-cart-and-wishlist-in-browser-storage.md) |

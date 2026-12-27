@@ -86,7 +86,7 @@ flowchart TB
 
 | Element | Type | Technology | Responsibility | Source path |
 |---------|------|------------|----------------|-------------|
-| Entry and Router | Component | React Router 6 | Creates the router, wraps the providers, shared layout | `Testing/client/src/main.jsx`, `Testing/client/src/App.jsx` |
+| Entry and Router | Component | React Router 7 | Creates the router, wraps the providers, shared layout | `Testing/client/src/main.jsx`, `Testing/client/src/App.jsx` |
 | Pages | Component | React | One file per route | `Testing/client/src/pages` |
 | Components | Component | React | Product UI, filter, sort, search, shelves, brand tiles, loading and error views | `Testing/client/src/components` |
 | Cart Context | Component | React Context | Holds `cartList`, toggles items, shows a toast | `Testing/client/src/context/CartContext.jsx` |
