@@ -5,8 +5,8 @@ tags: [architecture, ShoeVista]
 # ShoeVista — Architecture
 
 ## 1. Stack
-- Frontend: React 18 + Vite 5, React Router v6, Tailwind CSS, axios, react-toastify, react-slick, react-stars (Testing/client/package.json)
-- Backend: Node.js + Express 4, Mongoose 8 (Testing/server/package.json)
+- Frontend: React 18 + Vite 8, React Router v7, Tailwind CSS, axios, react-toastify, react-slick, react-stars (Testing/client/package.json)
+- Backend: Node.js + Express 4, Mongoose 9 (Testing/server/package.json)
 - Database: MongoDB, connected via Mongoose in Testing/server/index.js
 - Dev tooling: nodemon (server start script), ESLint (client lint script)
 

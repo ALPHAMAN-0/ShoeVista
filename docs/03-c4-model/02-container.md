@@ -10,7 +10,7 @@ flowchart TB
         client["<b>Client App</b><br/>[Container: React 18, Vite, Tailwind CSS]<br/>Renders pages, search, filter, cart and wishlist"]
         api["<b>API Server</b><br/>[Container: Express 4 on Node.js]<br/>Serves product JSON under /api"]
         storage[("<b>Browser Storage</b><br/>[Container: localStorage]<br/>Cart and wishlist ID lists")]
-        db[("<b>MongoDB</b><br/>[Container: MongoDB with Mongoose 8]<br/>Product documents")]
+        db[("<b>MongoDB</b><br/>[Container: MongoDB with Mongoose 9]<br/>Product documents")]
     end
     images["<b>Product Image Hosts</b><br/>[External System]"]
     cdns["<b>Font and CSS CDNs</b><br/>[External System]"]
@@ -38,8 +38,8 @@ flowchart TB
 |---------|------|------------|----------------|
 | Shopper | Person | Web browser | Uses the shop |
 | Maintainer | Person | HTTP client | Adds product records |
-| Client App | Container | React 18, Vite, React Router 6, Tailwind CSS | Pages, shopping state in the browser, calls to the API. Source: `Testing/client`. |
-| API Server | Container | Express 4 on Node.js, Mongoose 8 | Product queries, search, filter and product writes under `/api`. Source: `Testing/server`. |
+| Client App | Container | React 18, Vite, React Router 7, Tailwind CSS | Pages, shopping state in the browser, calls to the API. Source: `Testing/client`. |
+| API Server | Container | Express 4 on Node.js, Mongoose 9 | Product queries, search, filter and product writes under `/api`. Source: `Testing/server`. |
 | Browser Storage | Container (data store) | localStorage | Keeps the keys `cartList` and `wishList` |
 | MongoDB | Container (data store) | MongoDB, connected through `MONGO_URI` | Stores products. Hosting is not in the repo. |
 | Product Image Hosts | External system | Any HTTP host | Serves product images |

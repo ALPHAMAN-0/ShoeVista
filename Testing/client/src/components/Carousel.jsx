@@ -1,6 +1,9 @@
 import React from 'react'
-import Slider from "react-slick";
+import SlickSlider from "react-slick";
 import { arr } from "../assets/imageExport"
+
+// react-slick is a CommonJS package, and Vite 8 imports the whole module object.
+const Slider = SlickSlider.default ?? SlickSlider;
 
 
 const Carousel = () => {

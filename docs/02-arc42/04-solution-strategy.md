@@ -12,7 +12,7 @@ queries and does search and filter work.
 | Product records with optional fields | MongoDB with Mongoose schemas | [ADR-0002](../04-adr/0002-use-mern-stack.md) |
 | Clear mapping from URL to code | REST under the `/api` prefix, Express routers, controllers, models | [ADR-0004](../04-adr/0004-layered-rest-api-under-api-prefix.md) |
 | No accounts, so no server-side cart | React Context saved to `localStorage` | [ADR-0003](../04-adr/0003-cart-and-wishlist-in-browser-storage.md) |
-| Fast dev start, one route file, utility styling | Vite, React Router v6, Tailwind CSS | [ADR-0005](../04-adr/0005-vite-react-tailwind-client.md) |
+| Fast dev start, one route file, utility styling | Vite, React Router v7, Tailwind CSS | [ADR-0005](../04-adr/0005-vite-react-tailwind-client.md) |
 | Keep the client thin | Server-side queries with regular expressions and comparison operators | [ADR-0006](../04-adr/0006-server-side-search-and-filter-without-pagination.md) |
 | Keep pages small | Client shows up to 30 products in a grid and 50 in search. No server pagination. | [ADR-0006](../04-adr/0006-server-side-search-and-filter-without-pagination.md) |
 | Quality goal 1 (find shoes quickly) | Category, search, filter and sort features in the client | [§5](05-building-block-view.md), [§6](06-runtime-view.md) |
