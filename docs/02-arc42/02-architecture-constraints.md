@@ -7,7 +7,7 @@ Purpose: the technical, organisational and convention limits the design works wi
 | Constraint | Background / evidence |
 |---|---|
 | MERN stack: MongoDB, Express, React, Node.js | `README.md` |
-| Express 4 on Node.js, React 18, React Router 6, Vite 5, Tailwind CSS 3 | Versions from `Testing/server/package.json` and `Testing/client/package.json` |
+| Express 4 on Node.js, React 18, React Router 7, Vite 8, Tailwind CSS 3 | Versions from `Testing/server/package.json` and `Testing/client/package.json` |
 | Node.js server and client are ES module packages (`import`/`export`) | `"type": "module"` in `Testing/server/package.json` and `Testing/client/package.json` |
 | Data store is MongoDB, accessed through Mongoose 8 | `Testing/server/package.json`, `Testing/server/index.js` |
 | Database address comes from the environment variable `MONGO_URI` | `Testing/server/index.js` |

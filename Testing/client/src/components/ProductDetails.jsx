@@ -3,9 +3,12 @@ import React, { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import { Error, Loading } from './Loading';
 import Similar from './Similar';
-import ReactStars from 'react-stars';
+import ReactStarsModule from 'react-stars';
 import { useWishList } from '../context/WishListContext';
 import { useCart } from '../context/CartContext';
+
+// react-stars is a CommonJS package, and Vite 8 imports the whole module object.
+const ReactStars = ReactStarsModule.default ?? ReactStarsModule;
 
 const ProductDetails = () => {
     // Destructure context values for wishlist and cart operations
